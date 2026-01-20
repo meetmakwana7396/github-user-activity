@@ -50,6 +50,3 @@ github-activity <github-username>
 - Ensure the provided GitHub username is public and spelled correctly; otherwise GitHub will respond with a 404.
 
 Project page URL: https://roadmap.sh/projects/github-user-activity
-# github-user-activity
-# github-user-activity
-# github-user-activity
